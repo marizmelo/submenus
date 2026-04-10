@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liquid Glass SubMenus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="phone-screen">
+      <!-- Status Bar -->
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="white"><rect x="0" y="3" width="3" height="9" rx="1" opacity="0.4"/><rect x="4.5" y="2" width="3" height="10" rx="1" opacity="0.6"/><rect x="9" y="1" width="3" height="11" rx="1" opacity="0.8"/><rect x="13" y="0" width="3" height="12" rx="1"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="white"><path d="M8 3.6c1.8 0 3.4.7 4.6 1.9l1.4-1.4C12.4 2.5 10.3 1.6 8 1.6S3.6 2.5 2 4.1l1.4 1.4C4.6 4.3 6.2 3.6 8 3.6zm0 4c1 0 1.9.4 2.6 1l1.4-1.4c-1-1-2.4-1.6-4-1.6s-3 .6-4 1.6L5.4 8.6C6.1 8 7 7.6 8 7.6zm2 3.4L8 13l-2-2c.5-.6 1.2-1 2-1s1.5.4 2 1z"/></svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="white"><rect x="0" y="1" width="21" height="10" rx="2" stroke="white" stroke-width="1" fill="none"/><rect x="22" y="4" width="2" height="4" rx="1"/><rect x="2" y="3" width="17" height="6" rx="1"/></svg>
+        </div>
+      </div>
+
+      <!-- Header -->
+      <div class="header">
+        <div>
+          <h1>Explore</h1>
+          <p class="subtitle">San Francisco, CA</p>
+        </div>
+        <button class="menu-btn">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="white">
+            <circle cx="6" cy="6" r="2.5"/><circle cx="14" cy="6" r="2.5"/>
+            <circle cx="6" cy="14" r="2.5"/><circle cx="14" cy="14" r="2.5"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="cards-grid">
+        <div class="card card-a"></div>
+        <div class="card card-b"></div>
+        <div class="card card-c"></div>
+        <div class="card card-d"></div>
+        <div class="card card-e"></div>
+        <div class="card card-f"></div>
+      </div>
+
+      <!-- Fade overlay -->
+      <div class="fade-overlay"></div>
+
+      <!-- Sub Menu -->
+      <div class="sub-menu">
+        <div class="sub-menu-pill"></div>
+        <button class="sub-menu-item active" data-index="0">Rooms</button>
+        <button class="sub-menu-item" data-index="1">Inspiration</button>
+        <button class="sub-menu-item" data-index="2">Profiles</button>
+      </div>
+
+      <!-- Tab Bar -->
+      <div class="tab-bar">
+        <div class="tab-pill"></div>
+        <button class="tab-item" data-index="0" data-submenu="true">
+          <img src="icon-explore.svg" alt="Explore" width="32" height="32">
+          <span>Explore</span>
+        </button>
+        <button class="tab-item active" data-index="1" data-submenu="false">
+          <img src="icon-assistant.svg" alt="Assistant" width="32" height="32">
+          <span>Assistant</span>
+        </button>
+        <button class="tab-item" data-index="2" data-submenu="false">
+          <img src="icon-configs.svg" alt="Configs" width="32" height="32">
+          <span>Configs</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
