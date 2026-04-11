@@ -8,20 +8,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Move the tab bar pill to a given tab
   function moveTabPill(tab) {
-    const rect = tab.getBoundingClientRect();
-    const barRect = tabBar.getBoundingClientRect();
-    const left = rect.left - barRect.left;
-    tabPill.style.left = left + 'px';
-    tabPill.style.width = rect.width + 'px';
+    tabPill.style.left = tab.offsetLeft + 'px';
+    tabPill.style.width = tab.offsetWidth + 'px';
   }
 
   // Move the sub-menu pill to a given item
   function moveSubPill(item) {
-    const rect = item.getBoundingClientRect();
-    const menuRect = subMenu.getBoundingClientRect();
-    const left = rect.left - menuRect.left;
-    subMenuPill.style.left = left + 'px';
-    subMenuPill.style.width = rect.width + 'px';
+    subMenuPill.style.left = item.offsetLeft + 'px';
+    subMenuPill.style.width = item.offsetWidth + 'px';
   }
 
   // Tab click handler
